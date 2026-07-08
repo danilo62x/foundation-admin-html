@@ -1,0 +1,16 @@
+{
+  "name": "html-foundation-admin-template",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "sass assets/scss/app.scss assets/css/app.css --load-path=node_modules --style=compressed --no-source-map",
+    "watch": "sass assets/scss/app.scss assets/css/app.css --watch --load-path=node_modules --style=compressed --no-source-map",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "foundation-sites": "^6.8.1",
+    "sass": "^1.80.0",
+    "vite": "^6.0.7"
+  }
+}

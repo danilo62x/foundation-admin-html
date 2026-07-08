@@ -1,0 +1,4 @@
+node_modules
+.DS_Store
+*.local
+# Note: assets/css/app.css IS committed (precompiled sass output shipped with the template)
