@@ -6,8 +6,6 @@
 
 Static admin template built with plain HTML5, vanilla JavaScript and Foundation Sites 6, used as CSS only. There is no jQuery and no Foundation JS: all interactivity comes from the template's own scripts, which inject the layout, keep UI state in localStorage and translate the interface. The 25 pages at the project root link a stylesheet compiled from SCSS (`assets/css/app.css`, committed to the repo), so there is no runtime build step. Each page is a self-contained `.html` file that can be dropped into any backend (PHP, Rails, Django, .NET, Node).
 
-Live preview: https://template.dev.br/preview/foundation-admin-html/
-
 ## Pages included
 
 All 25 pages live at the project root.
@@ -138,11 +136,14 @@ The interface text ships in Portuguese and can switch to English or Spanish. `as
 
 ## Related templates
 
-This is the static HTML edition of the Foundation Admin family. The same 25 screens exist for React 19, Vue 3, Angular 19 and Laravel 11, sharing one design system. The full catalog, free and paid, is at https://template.dev.br.
+This template also exists in 4 other stacks, with the same screens and visual identity. All of them are free:
 
-## Support this project
+- React 19: https://github.com/danilo62x/foundation-admin-react
+- Vue 3: https://github.com/danilo62x/foundation-admin-vue3
+- Angular 19: https://github.com/danilo62x/foundation-admin-angular
+- Laravel 11: https://github.com/danilo62x/foundation-admin-laravel
 
-This template is free under the MIT license. If it saves you time, you can support development with a donation of any amount at https://template.dev.br/doar?template=foundation-admin-html.
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
